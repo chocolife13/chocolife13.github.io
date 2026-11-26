@@ -1,12 +1,23 @@
+/*  Welcome to my CSS 
+*/
+
+/* Reset */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
 body {
     font-family: "comic-relief";
     background-color: #309c78;
     color: rgb(25, 25, 165);
     text-shadow: 
     -1px -1px 0 #000,
-     1px -1px 0 #000,
+    1px -1px 0 #000,
     -1px  1px 0 #000,
-     1px  1px 0 #000;
+    1px  1px 0 #000;
     background-image: url("/assets/bg/windows_vista_50.jpg");
     background-size: 100% 100%;
     background-repeat: no-repeat;
@@ -17,14 +28,13 @@ body {
 }
 
 ::selection {
-  background-color: #174dc980; /* Couleur de fond */
-  color: #14a8e2;           /* Couleur du texte */
+    background-color: #174dc980; /* Couleur de fond */
+    color: #14a8e2;           /* Couleur du texte */
 }
 
 @font-face {
     font-family: "comic-relief";
     src: url("assets/font/ComicRelief-Regular.ttf");
-
 }
 
 .header{
