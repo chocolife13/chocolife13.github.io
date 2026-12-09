@@ -1,0 +1,20 @@
+body{
+    background-image: url(/assets/bg/materialdictionary206_200.jpg);
+}
+
+
+
+img{
+    width:25vi;
+    padding: 1vi;
+    transition: transform 0.1s ease-in allow-discrete;
+    
+}
+
+img:hover{
+    border-radius: 100px;
+    background-color: rgba(96, 171, 209, 0.426);
+    outline: solid 1px white;
+    transform: scale(110%);
+    cursor: zoom-in;
+}
